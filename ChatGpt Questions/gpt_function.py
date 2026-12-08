@@ -11,11 +11,23 @@ even(b)
 
 # Q.2 calculate the sum of any number using function
 def sum(a,b,c):
-    add=a+b+c+d
+    add=a+b+c
     print(add)
 
 a,b,c=int(input("Enter any three number :"))
 sum()
+
+# (or)
+
+
+def total(*arg):
+    print(sum(list))
+
+list=[20,40,20,20]
+total(list)
+
+
+
 
 # Q.3 Create a function greet() that prints:
 def greet():
@@ -38,9 +50,9 @@ add(x,y)
 
 def check_even(f):
     if f%2==0:
-        print(even)
+        print("even")
     else:
-        print(odd)
+        print("odd")
 
 g=7
 check_even(g)
@@ -56,20 +68,19 @@ def largest(a,b,c):
     else:
         print(c)
 
-x,y,z= map(input("Enter three numbers: ")).split()
+x,y,z=map(int,input("Enter any three number :").split())
 
 largest(x,y,z)
 
 # Q.5 Create a function that calculates the factorial of a number.
-def fact(a):
-    facto=1
-    for i in range(1,a+1):
-        facto=facto*(i)
-    print(facto)
+def facto(n):
+    if n==0 or n==1:
+        return 1
+    else:
+        return n*facto(n-1)
+result=facto(5)
+print(result)
 
-o=int(input("Input :"))
-
-fact(o)
 
 # Q6.Create a function that checks whether a given word is a palindrome.
 def palindrome(word):
@@ -83,15 +94,10 @@ palindrome(a)
 
 #Q7.Create a function that accepts a list of marks and returns the average.
 
-def average(list):
-    aver=0
-    for i in list:
-        aver=aver+i
-    return aver/len(list)
-
-lis=[80, 90, 70, 85, 95] #[20,20,10,40]
-result=average(lis)
-print(result)
+def marks(list):
+    total=sum(list)
+    print(total/len(list))
+marks([20,20])
 
 
 # Q8. Create a function that accepts a sentence and:
@@ -99,14 +105,11 @@ print(result)
 # - Converts all letters to lowercase.
 
 def text(sentence):
-    print(sentence.strip().lower())
+    print(sentence.strip())
+a=str(input("Enter text :"))
+text(a)
 
-message=str(input("Give your message :"))
-text(message)
-
-
-
-##  Default Argument's 
+#  Default Argument's
 # Q.Coding assignment: Create a function welcome() that accepts name and course, 
 # where course has a default value of "Artificial Intelligence". Print both values.
 
@@ -116,7 +119,7 @@ def welcome(name,course="Artificial Intelligence"):
 welcome("Arjun")
 
 
-## Positinal and Keyword argument 
+# Positinal and Keyword argument
 
 # Create a function called employee_info():
 # - Parameters: name, age, salary.
@@ -150,7 +153,8 @@ def sum(*total):
 
 sum(20,20,10)
 
-# Q. Create a function add_numbers(*args) that accepts any number of numbers and returns their sum.
+# Q. Create a function add_numbers(*args) that accepts any number of
+#    numbers and returns their sum.
 #    Test it with:
 
 def add_numbers(*total):
@@ -166,7 +170,7 @@ add_numbers(10, 20, 30, 40)
 
 def student_details(**info):
     print(info["name"])
-    print(info["age"])             # How to access the dictionary 
+    print(info["age"])             # How to access the dictionary
     print(info["branch"])
 
 student_details(name="Arjun", age=19, branch="CSE-AI")
@@ -178,6 +182,4 @@ def stud(**infos):
         print(key,"=",value )
 
 stud(name="Arjun", age=19, branch="CSE-AI")
-
-
 

@@ -4,7 +4,7 @@
 
 def demo():
     x=50
-    print(x)
+    print(x)  # print()Ar
 
 # Q.Create a global variable college = "GHRCEM" and print it inside a function.
 

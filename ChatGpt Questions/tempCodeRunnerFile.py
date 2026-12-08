@@ -1,21 +1,10 @@
-# Q.1 Take a name as input and print it in uppercase.
-# name=str(input("Enter your name :"))
-# print(name.upper())
+# 1. Public Variables
+# # Public variables can be accessed from inside and outside the class.
 
-# # Q.2 Reverse "Python" using slicing.
-# text="Python"
-# print(text[::-1])
+# class Student:
+#     def __init__(self,name):
+#         self.name=name
+#         print(self.name)
+# s1=Student("Arjun")
 
-# # Q.3 Count how many times "a" appears in "banana".
-# text="banana"
-# print(text.count())
-
-# # Q.4 Remove extra spaces from "   Hello Python   "
-
-# name="   Hello Python   "
-# print(name.strip())
-
-# # Q.5 Convert "Python,Java,C++" into a list using split().
-
-# A="Python,Java,C++"
-# print(A.split(","))
+# print(s1.name

@@ -8,7 +8,8 @@ print(text[::-1])
 
 # Q.3 Count how many times "a" appears in "banana".
 text="banana"
-print(text.count())
+number=text.count("a")
+print(number)
 
 # Q.4 Remove extra spaces from "   Hello Python   "
 
