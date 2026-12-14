@@ -99,3 +99,5 @@ Method	    Purpose
 2.Setter	2.Updates private data'''
 
 # Hindi: Getter ka kaam data ko read karna hai, aur Setter ka kaam data ko update karna hai.
+
+

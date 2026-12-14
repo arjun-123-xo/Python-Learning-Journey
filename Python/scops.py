@@ -1,12 +1,14 @@
 
 
-# Q. Create a function demo() with a variable x = 50. Print it inside the function.
+# Q. Create a function demo() with a variable x = 50. 
+#    Print it inside the function.
 
 def demo():
     x=50
     print(x)  # print()Ar
 
-# Q.Create a global variable college = "GHRCEM" and print it inside a function.
+# Q.Create a global variable college = "GHRCEM"
+#    and print it inside a function.
 
     college="GHRCEM"
     def f():

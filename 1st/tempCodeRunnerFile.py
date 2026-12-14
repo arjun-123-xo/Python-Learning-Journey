@@ -1,0 +1,1 @@
+ print("Even number from 2 to 20 :", i)
