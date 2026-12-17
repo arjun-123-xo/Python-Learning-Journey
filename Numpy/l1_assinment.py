@@ -113,3 +113,5 @@ print(np.mean(data))
 
 print(np.sum(min,axis=1))
 
+
+

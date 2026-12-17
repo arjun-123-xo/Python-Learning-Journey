@@ -1,7 +1,7 @@
 
 # Operation 
 
-# open(),read(),
+# .open(),.read(),.write()
 
 
 # 1. Opening a file
@@ -10,10 +10,10 @@
 
 # mode can be =
 # "r" = Read file
-# "w" = write any thing in a file
+# "w" = write any things in a file
 # "a" = Append means adding new content without deleting old content.
-# "x" =
-# "r+" =
+# "x" = Create a new file (error if it exists)
+# "r+" = Read and write
 
 ####   w  ###
 
@@ -23,7 +23,15 @@ file.write("\n I am a Coder ")
 
 file.close()
 
-###  r  ###
+text=open("student.txt","w")
+
+text.write("Hii I am again")
+
+text.close
+
+
+
+##  r  ###
 
 # 1)
 file=open("student.txt","r")
@@ -47,6 +55,35 @@ file=open("student.txt","r")
 first=file.readlines()
 print(first)
 file.close()
+
+
+'''
+Access individual lines
+Because readlines() returns a list, you can access elements using indexing.
+'''
+file = open("student.txt", "r")
+
+data = file.readlines()
+
+print(data[0])
+print(data[1])
+print(data[2])
+
+file.close()
+
+
+'''
+But with with open(), Python automatically closes the file when the block finishes
+'''
+
+with open("student","r") as pop:
+    data=pop.read()
+    print(data)
+
+# "Here I not write { pop.close() }"
+# "You don't need to write pop.close() manually."
+
+
 
 
 ###  a  ###
