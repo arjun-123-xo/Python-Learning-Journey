@@ -1,7 +1,7 @@
 # pip=Pip Installs Packages.
-# It is Python's package installer  
+# It is Python's package installer
 # It allows you to install external libraries and tools.
-# Ex: 
+# Ex:
 ''' Python doesn't include NumPy, Pandas or TensorFlow in its 
 standard library. You can install them using pip.
 '''

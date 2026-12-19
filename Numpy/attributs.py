@@ -84,7 +84,10 @@ a2=np.array([
     [90, 100, 110, 120]
 ])
 
+a=np.array(["Arjun",2,3])
 print(a2.ndim)
 print(a2.size)
 print(a2.shape)
 print(a2.dtype)
+
+print(a.dtype)
