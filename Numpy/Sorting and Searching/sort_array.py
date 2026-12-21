@@ -99,7 +99,7 @@ import numpy as np
 # print(np.argmax(a, axis=1))  # [1 2]
 
 
-##################     NumPy Filtering      #################
+###############################     NumPy Filtering      #################
 
 # use condition in this bracket = []
 
@@ -122,7 +122,7 @@ Operator	Meaning
 '''
 
 
-#################      NumPy np.unique()    ##################
+##############################      NumPy np.unique()    ##################
 
 '''  np.unique() returns only the unique (non-repeated)
         elements from an array, in sorted order.
@@ -137,7 +137,13 @@ result = np.unique(marks)
 
 print(result)    # [60 70 80 90]
 
-values, counts = np.unique(marks, return_counts=True)
+values, counts = np.unique(marks, return_counts=True)  # count = Frequency of each element
+
+'''
+- np.unique(marks) → Finds all unique (non-repeated) values.
+- return_counts=True → Counts how many times each unique value appears.
+'''
+
 
 print(values)
 print(counts)
@@ -153,5 +159,8 @@ Explaination ::
 - 80 appears twice.
 - 90 appears twice.
         '''
+
+
+
 
 
