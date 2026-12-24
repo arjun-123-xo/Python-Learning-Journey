@@ -28,7 +28,7 @@ Because the array has two dimensions: rows and columns.
 
 '''
 Concept 2
-            shape – Rows and Columns
+            shape – (Rows , Columns)
 
 shape tells us the size of each dimension
 
@@ -91,3 +91,4 @@ print(a2.shape)
 print(a2.dtype)
 
 print(a.dtype)
+

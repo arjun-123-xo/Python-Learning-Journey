@@ -42,7 +42,7 @@ for i in numbers:
 
 print(even)
 
-# List Comprehension method ::
+############################## List Comprehension method ::  #########################
 
 numbers = [1, 2, 3, 4, 5, 6, 7, 8]
 
@@ -74,11 +74,11 @@ print(vowels)
 '''
 Nested List Comprehension
 '''
-result = [(i, j) for i in range(1, 3) for j in range(1, 3)]   
+result = [(i, j) for i in range(1, 3) for j in range(1, 3)]
 
 print(result)
 
-''' 
+'''
 result = []
 
 for i in range(1, 3):
@@ -86,4 +86,50 @@ for i in range(1, 3):
         result.append((i, j))
 '''
 
+
+############################   2. Set Comprehension {}  #######################
+
+# Definition: Set comprehension creates a new set using an iterable.
+#              It automatically removes duplicate values.
+
+
+'''
+Syntax :: new_set = {expression for item in iterable}
+'''
+numbers = [1, 2, 2, 3, 3, 4]
+
+unique = {x for x in numbers}
+
+print(unique)
+
+# 2) 2: With condition
+
+numbers = [1, 2, 3, 4, 5, 6]
+
+even = {x for x in numbers if x % 2 == 0}
+
+print(even)
+
+''' {2, 4, 6} '''
+
+
+############################   3. Dictionary Comprehension {key: value}  ###############
+
+''' Syntax :: new_dict = {key: value for item in iterable}
+'''
+
+numbers = [1, 2, 3, 4, 5]
+
+squares = {x: x**2 for x in numbers}
+
+print(squares)
+
+
+# a) 2: With condition
+
+numbers = [1, 2, 3, 4, 5, 6]
+
+even = {x: x**2 for x in numbers if x % 2 == 0}
+
+print(even)
 

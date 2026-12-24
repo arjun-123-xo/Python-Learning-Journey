@@ -42,9 +42,9 @@ print(np.argmin(a))  # 0
 Aggregate functions on 2D arrays
 '''
 marks = np.array([
-    [70, 80, 90],
-    [40, 50, 60],
-    [85, 95, 75]
+        [70, 80, 90],
+        [40, 50, 60],
+        [85, 95, 75]
 ])
 
 print(np.sum(marks))
@@ -62,9 +62,9 @@ print(np.min(marks))
 
 Example ::
 marks = np.array([
-    [70, 80, 90],
-    [40, 50, 60],
-    [85, 95, 75]
+        [70, 80, 90],
+        [40, 50, 60],
+        [85, 95, 75]
 ])
 
 '''

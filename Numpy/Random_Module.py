@@ -15,7 +15,7 @@ print(a)
 
 '''
 
-###########################   2. np.random.rand()     ###################3
+###########################   2. np.random.rand()     ###################
 
 # Generates random decimal values between 0 and 1.
 
@@ -34,7 +34,7 @@ Negative and positive values are both possible.
 
 ''' [0.23 0.75 0.41] may be differ '''
 
-#####################    3. np.random.randn()   ##########
+#####################    3. np.random.randn()   #############
 
 # Generates random values from a standard normal distribution.
 

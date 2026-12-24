@@ -12,7 +12,7 @@ import numpy as np
 
 
 # ##########      2. Sorting a 2D array      ###########
-# #  Same 
+# #  Same
 
 
 # a = np.array([
@@ -40,7 +40,7 @@ import numpy as np
 #     [60 40 50]]
 # '''
 
-# #  ROw-wise 
+# #  ROw-wise
 # print(np.sort(a,axis=1))  # It sort row's one by one 
 # '''
 # Output::
@@ -62,10 +62,10 @@ import numpy as np
 # Output ::
 #         (array([2, 3, 4]),)
 
-# If you want output like 
+# If you want output like
 # [30,40,50]
 
-# then you need to write 
+# then you need to write
 # print(a.[np.where(a>20)])
 # '''
 # print(a[np.where(a>20)])
@@ -158,9 +158,6 @@ Explaination ::
 - 70 appears twice.
 - 80 appears twice.
 - 90 appears twice.
-        '''
-
-
-
+'''
 
 
